@@ -1,0 +1,77 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background-color: #ef5350;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    
+}
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 6px;
+    gap: 1200px;
+}
+nav{
+    margin: auto;
+    
+}
+nav .nav-btn{
+    background: none;
+    border: none;
+    color: #f0f2f5;
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 15px;
+    margin-left: 10px;
+   
+    
+}
+.item-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.item-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    
+}
+
+
+
+.item-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+
+#item-list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:30px ;
+}
